@@ -1,0 +1,25 @@
+# C++ Garbage
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dll
+*.dylib
+
+# Python Garbage
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# IDE settings (Visual Studio Code, etc)
+.vscode/
+.idea/
+*.swp
+
+# Venv
+venv

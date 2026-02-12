@@ -1,0 +1,31 @@
+ETSIIT (Pikachu) (M) @ Light Ball  
+Ability: Static  
+Level: 50  
+Tera Type: Electric  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Wild Charge  
+- Volt Switch  
+- Fake Out  
+
+Magneton  
+Ability: Magnet Pull  
+Level: 32  
+Tera Type: Electric  
+EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe  
+Bold Nature  
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe  
+- Discharge  
+- Light Screen  
+- Reflect  
+- Protect
+
+Dragonite @ Loaded Dice  
+Ability: Pure Power  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Atk / 252 Def / 252 SpA / 252 SpD / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Scale Shot  
+- Dragon Ascent  
+- Behemoth Blade
